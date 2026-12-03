@@ -4,7 +4,6 @@ import { Card } from "@/components/Card";
 import { Reveal } from "@/components/Reveal";
 import Image, { StaticImageData } from "next/image";
 import emscaleLogo from "@/assets/images/logos/emscale.png";
-import nullclassLogo from "@/assets/images/logos/nullclass.png";
 
 type Experience = {
   company: string;
@@ -28,29 +27,10 @@ const experiences: Experience[] = [
     role: "AI Intern",
     current: true,
     points: [
-      "Working on AI-driven software as part of the Emscale team",
-    ],
-  },
-  {
-    company: "CoderOne",
-    period: "Jun 2024 – Aug 2024",
-    role: "Web Development Intern",
-    points: [
-      "Built a React feedback management system that cut manual effort by 40%",
-      "Integrated real-time data handling, improving efficiency by 30%",
-      "Presented data-driven insights to the company and was recognized for process improvement",
-    ],
-  },
-  {
-    company: "NullClass",
-    period: "Apr 2024 – Jul 2024 · Remote",
-    logo: nullclassLogo,
-    logoFill: true,
-    role: "Web Development Intern",
-    points: [
-      "Built a YouTube clone in React with dynamic video rendering and user authentication",
-      "Improved user experience by 25% and optimized content recommendations",
-      "Commended for innovative design and functionality",
+      "Built and own an AEO (Answer Engine Optimization) agent that writes answer-first guides from verified facts and publishes them after human approval. The company site is now cited in Bing and Copilot AI answers",
+      "Built the RAG backend for the company website chatbot: hybrid keyword + vector search with cited answers from Claude on Amazon Bedrock, scoring 42/42 on the acceptance test set",
+      "Helped replace paid LLM and speech APIs with self-hosted open-source models, owning the voice pipeline (speech-to-text, LLM, text-to-speech) and the knowledge-base search",
+      "Shipped features and fixes on the voice AI platform through reviewed pull requests with regression tests",
     ],
   },
 ];
@@ -62,7 +42,7 @@ export const ExperienceSection = () => {
         <SectionHeader
           eyebrow="Experience"
           title="Where I've Worked"
-          description="From internships to engineering at Emscale, here's what I've been building."
+          description="Building AI agents, RAG systems and open-source model infrastructure at Emscale."
         />
         <div className="mt-10 md:mt-20 flex flex-col gap-20">
           {experiences.map((exp, expIndex) => (

@@ -7,11 +7,11 @@ import bookImage from "@/assets/images/book-cover.png";
 import Image from "next/image";
 import { FaJava, FaAws } from "react-icons/fa";
 import { HiSparkles } from "react-icons/hi2";
-import { RiRobot2Line, RiPlugLine, RiVoiceprintLine, RiSearchEyeLine, RiFlowChart } from "react-icons/ri";
+import { RiRobot2Line, RiPlugLine, RiSearchEyeLine, RiFlowChart, RiCpuLine, RiDatabase2Line } from "react-icons/ri";
 import {
-  SiFastapi, SiPython, SiLangchain, SiOpenai, SiAnthropic, SiTypescript,
-  SiSpringboot, SiJavascript,
-  SiDocker, SiKubernetes, SiJenkins, SiGithub, SiMysql, SiPostgresql, SiMongodb,
+  SiFastapi, SiPython, SiLangchain, SiOpenai, SiAnthropic, SiTypescript, SiHuggingface,
+  SiSpringboot,
+  SiDocker, SiKubernetes, SiGit, SiGithub, SiPostgresql,
 } from "react-icons/si";
 import mapImage from "@/assets/images/map2.png"
 import smileMemoji from "@/assets/images/memoji-smile.png"
@@ -20,35 +20,38 @@ import { ToolboxItems } from "@/components/ToolboxItems";
 import { motion } from 'framer-motion';
 import { useRef } from "react";
 
-// Current focus (highlighted) first, then AI stack from Emscale work, then core languages
+// Current focus (highlighted) first, then the AI stack from Emscale work, then other languages.
+// Emscale work is listed by technology only: no product or client names.
 const developmentTools = [
-  { title: 'Generative AI', iconType: HiSparkles, highlight: true },
-  { title: 'FastAPI', iconType: SiFastapi, highlight: true },
-  { title: 'AWS Bedrock', iconType: FaAws, highlight: true },
-  { title: 'Python', iconType: SiPython },
+  { title: 'Python', iconType: SiPython, highlight: true },
+  { title: 'RAG', iconType: RiDatabase2Line, highlight: true },
+  { title: 'AI Agents', iconType: RiRobot2Line, highlight: true },
+  { title: 'Open-Source LLMs', iconType: RiCpuLine, highlight: true },
+  { title: 'Generative AI', iconType: HiSparkles },
   { title: 'LangChain', iconType: SiLangchain },
   { title: 'LangGraph', iconType: RiFlowChart },
-  { title: 'AI Agents', iconType: RiRobot2Line },
-  { title: 'MCP', iconType: RiPlugLine },
-  { title: 'Sarvam AI', iconType: RiVoiceprintLine },
-  { title: 'OpenAI', iconType: SiOpenai },
+  { title: 'Hugging Face', iconType: SiHuggingface },
+  { title: 'llama.cpp', iconType: RiCpuLine },
+  { title: 'AWS Bedrock', iconType: FaAws },
   { title: 'Claude API', iconType: SiAnthropic },
-  { title: 'SEO', iconType: RiSearchEyeLine },
+  { title: 'OpenAI', iconType: SiOpenai },
+  { title: 'FastAPI', iconType: SiFastapi },
+  { title: 'MCP', iconType: RiPlugLine },
+  { title: 'AEO / SEO', iconType: RiSearchEyeLine },
   { title: 'TypeScript', iconType: SiTypescript },
   { title: 'Java', iconType: FaJava },
   { title: 'Spring Boot', iconType: SiSpringboot },
-  { title: 'JavaScript', iconType: SiJavascript },
 ];
 
-const devOpsTools = [
+const infraTools = [
   { title: 'Docker', iconType: SiDocker },
   { title: 'Kubernetes', iconType: SiKubernetes },
-  { title: 'Jenkins', iconType: SiJenkins },
-  { title: 'GitHub', iconType: SiGithub },
   { title: 'AWS', iconType: FaAws },
-  { title: 'MySQL', iconType: SiMysql },
   { title: 'PostgreSQL', iconType: SiPostgresql },
-  { title: 'MongoDB', iconType: SiMongodb },
+  { title: 'pgvector', iconType: RiDatabase2Line },
+  { title: 'Chroma', iconType: RiDatabase2Line },
+  { title: 'Git', iconType: SiGit },
+  { title: 'GitHub', iconType: SiGithub },
 ];
 
 const hobbies = [
@@ -119,13 +122,13 @@ export const AboutSection = () => {
             <Card className="h-[320px] p-0 md:col-span-3 lg:col-span-2">
               <CardHeader
                 title={"My Toolbox"}
-                description={"Explore the technologies and tools I use to craft exceptional digital experiences."}
+                description={"The languages, models and tools I use to build RAG systems, AI agents and LLM pipelines."}
                 className=""
               />
 
 
               <ToolboxItems items={developmentTools} itemsWrapperClassName="animate-move-left [animation-duration:50s]" />
-              <ToolboxItems items={devOpsTools} className="mt-6" itemsWrapperClassName="animate-move-right [animation-duration:30s]" />
+              <ToolboxItems items={infraTools} className="mt-6" itemsWrapperClassName="animate-move-right [animation-duration:30s]" />
 
             </Card>
           </div>

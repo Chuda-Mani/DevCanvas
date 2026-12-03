@@ -11,8 +11,8 @@ const calistoga = Calistoga({
 });
 
 export const metadata: Metadata = {
-  title: "Chuda Mani Kakarla | AI Intern at Emscale · Full-Stack & DevOps",
-  description: "Portfolio of Chuda Mani Kakarla, AI Intern at Emscale and developer specializing in full-stack development (React, Next.js, Spring Boot) and DevOps.",
+  title: "Chuda Mani Kakarla | AI Intern at Emscale · Python, RAG & AI Agents",
+  description: "Portfolio of Chuda Mani Kakarla, AI Intern at Emscale and Python developer building RAG chatbots, AEO agents for AI search, and voice AI on self-hosted open-source LLMs.",
 };
 
 export default function RootLayout({

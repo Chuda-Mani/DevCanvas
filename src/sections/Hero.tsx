@@ -130,7 +130,7 @@ export const HeroSection = () => {
         </Reveal>
         <Reveal delay={0.15} className='max-w-lg mx-auto'>
           <h1 className='font-serif text-4xl md:text-6xl text-center mt-8 tracking-wide'>Hi, I&apos;m Chuda Mani Kakarla</h1>
-          <p className='mt-4 text-center text-white/60 md:text-lg'>AI Intern at Emscale and a full-stack + DevOps developer. I build full-stack products with React, Next.js and Spring Boot, and automate how they ship with Docker, Kubernetes, Jenkins and AWS.</p>
+          <p className='mt-4 text-center text-white/60 md:text-lg'>AI Intern at Emscale and a Python developer building with LLMs. I build RAG chatbots that answer with cited sources, an AEO agent that gets websites cited by AI search, and voice AI that runs on self-hosted open-source LLMs instead of paid APIs.</p>
         </Reveal>
         <Reveal delay={0.3} className='flex flex-col md:flex-row justify-center items-center mt-8 gap-4'>
           <a href="#projects" className='btn-secondary'>

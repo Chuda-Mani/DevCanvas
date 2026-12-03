@@ -4,7 +4,6 @@ import ArrowUpRightIcon from "@/assets/icons/arrow-up-right.svg";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Card } from "@/components/Card";
 import { Reveal } from "@/components/Reveal";
-import FreshifyImage from "@/assets/images/pro2.png"
 
 type Project = {
   label: string;
@@ -18,6 +17,42 @@ type Project = {
 
 const portfolioProjects: Project[] = [
   {
+    label: "AI Agent",
+    year: "2026",
+    title: "AEO Agent: Getting Cited by AI Search",
+    results: [
+      { title: "Finds the questions buyers ask ChatGPT, Perplexity and Google AI, then scores and prioritizes them" },
+      { title: "Writes answer-first guides from verified product facts only, with an automated quality gate" },
+      { title: "Human approval via Teams cards before CMS publishing; runs weekly on Kubernetes CronJobs" },
+      { title: "Live in production: guides are indexed by Google and cited in Bing and Copilot answers" },
+    ],
+    stack: ["TypeScript", "Node.js", "OpenAI API", "Claude API", "Zod", "Google Ads API", "Docker", "Kubernetes (EKS)", "MS Teams"],
+  },
+  {
+    label: "RAG Chatbot",
+    year: "2026",
+    title: "Website RAG Chatbot Backend",
+    results: [
+      { title: "Crawls the site (with headless-browser rendering), chunks by heading and builds a vector library" },
+      { title: "Hybrid BM25 + vector search with parent expansion; every answer cites its source pages" },
+      { title: "Says \"I don't know\" instead of guessing: 42/42 on the acceptance set, ~2.5 s per answer" },
+      { title: "A build goes live only if its safety checks pass, with automatic rollback on deploy" },
+    ],
+    stack: ["Python", "LangChain", "Claude Haiku", "Amazon Bedrock", "OpenAI Embeddings", "Chroma", "BM25", "Playwright"],
+  },
+  {
+    label: "Open-Source AI",
+    year: "2026",
+    title: "Replacing Paid LLMs with Open Source",
+    results: [
+      { title: "Swapped a voice AI platform's paid LLM and speech APIs for self-hosted open-source models" },
+      { title: "Voice pipeline: Qwen3-ASR (ears) → Qwen3-30B-A3B via llama.cpp (brain) → Kokoro (voice)" },
+      { title: "Knowledge base on bge-m3 embeddings + bge-reranker, running end to end at $0 API cost" },
+      { title: "Built an eval harness that scores candidate models on tool calls, safety rules and latency" },
+    ],
+    stack: ["Python", "Qwen3", "llama.cpp", "Qwen3-ASR", "Kokoro TTS", "bge-m3", "Hugging Face", "Kaggle GPUs"],
+  },
+  {
     label: "Hackathon Winner",
     year: "2024",
     title: "Blogging Management System",
@@ -28,38 +63,13 @@ const portfolioProjects: Project[] = [
     ],
     stack: ["Java", "Spring Boot", "REST API", "MySQL"],
   },
-  {
-    label: "DevOps",
-    year: "2025",
-    title: "Dockerized Portfolio with Nginx",
-    results: [
-      { title: "Containerized a static site on a lightweight nginx:alpine image" },
-      { title: "One-command local run with Docker Compose and auto-restart" },
-      { title: "Reproducible builds that run identically on any machine" },
-    ],
-    stack: ["Docker", "Docker Compose", "Nginx", "HTML/CSS/JS"],
-    link: { href: "https://github.com/Chuda-Mani/Dockerized-Portfolio", text: "View on GitHub" },
-  },
-  {
-    label: "Web App",
-    year: "2024",
-    title: "Freshify: Fresh Produce Store",
-    results: [
-      { title: "Streamlined product browsing for quick purchases" },
-      { title: "Enhanced customer engagement with an intuitive interface" },
-      { title: "Integrated features for boosting sales and expanding market reach" },
-    ],
-    stack: ["HTML", "CSS", "JavaScript"],
-    link: { href: "https://chuda-mani.github.io/Freshify/", text: "Visit Live Site" },
-    image: FreshifyImage,
-  },
 ];
 
 export const ProjectsSection = () => {
   return (
     <section id="projects" className="section">
       <div className="container">
-        <SectionHeader title={"Featured Projects"} eyebrow={"Real-World Results"} description={"See how I transformed concepts into engaging digital experiences."}/>
+        <SectionHeader title={"Featured Projects"} eyebrow={"Real-World Results"} description={"What I've built with RAG, AI agents and open-source LLMs."}/>
 
         <div className="mt-10 md:mt-20 flex flex-col gap-20">
           {portfolioProjects.map((project, projectIndex) => (

@@ -13,9 +13,10 @@ Repo: https://github.com/Chuda-Mani/DevCanvas — Vercel auto-deploys on push to
 - Tech/brand icons come from `react-icons`; use filled sets (si, fa, ri, hi2) — the toolbox gradient fill turns stroke icons (tb, lu) into blobs
 
 ## Content facts (confirmed with owner)
-- Current role: AI Intern at Emscale (start date and responsibilities still to be provided)
+- Current role: AI Intern at Emscale (start date still to be provided). Experience shows ONLY this role; CoderOne/NullClass internships were removed at the owner's request
+- Featured Projects lead with three Emscale projects (AEO agent, website RAG chatbot, open-source LLM replacement), described by technology only
 - Certification links must be public URLs (credly.com/badges/<id>, not credly.com/earner/...). The Red Hat Credly badge is "2024 Red Hat Academy – Program Learner", so it is labelled "View badge"
-- Still missing: Salesforce/TCS/Cambridge credential links, CoderOne logo, real hobbies and book cover
+- Still missing: Salesforce/TCS/Cambridge credential links, real hobbies and book cover
 - Emscale work projects (NexusAI, Sarvam, SEO agent) may be listed only as technology names — no client or product details
 
 ## Local setup notes
